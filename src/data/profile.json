@@ -1,7 +1,7 @@
 {
   "site": {
-    "title": "Gianmarco Cavallo - Freelance front-end Developer",
-    "description": "I'm a developer based in Italy, passionate about user experience and specializing in engaging animations and micro-interactions. My primary tools of choice include: JavaScript, React, Solid.js, Astro, Svelte, and Node.js.",
+    "title": "Victor Anyalewechi - UI/UX Designer",
+    "description": "I'm a UI/UX designer with skills in Frontend Development based in Canada, passionate about creating great digital experiences for users. My skills and tools of choice include: User Research, Wireframing, Prototyping, JavaScript, React",
     "footer": {
       "year": "2026",
       "prefix": "Built on",
@@ -11,34 +11,34 @@
     }
   },
   "seo": {
-    "personName": "Gianmarco",
-    "jobTitle": "Freelance Frontend Developer",
+    "personName": "Victor",
+    "jobTitle": "UI/UX Designer & Front End Developer",
     "worksFor": "Self-Employed",
-    "location": "Italy",
-    "countryCode": "IT",
-    "nationality": "Italy",
-    "publisherName": "Gianmarco",
+    "location": "Canada",
+    "countryCode": "CA",
+    "nationality": "Nigerian",
+    "publisherName": "Victor",
     "sameAs": [
-      "https://www.linkedin.com/in/gianmarco-cavallo/",
-      "https://github.com/Ladvace"
+      "https://www.linkedin.com/in/victor-anyalewechi-127066186/",
+      "https://github.com/Lewechivic"
     ]
   },
   "intro": {
     "welcomeLabel": "welcome",
-    "name": "Gianmarco Cavallo",
-    "summary": "a software developer with strong focus on the user experience, animations and micro interactions",
+    "name": "Victor Anyalewechi",
+    "summary": "A UI/UX Designer with a strong command of visual communications, and a touch of Frontend Development skills.",
     "socialButtons": [
       {
         "ariaLabel": "github profile",
         "screenReaderLabel": "GitHub Profile",
         "icon": "ri:github-fill",
-        "url": "https://github.com/Ladvace"
+        "url": "https://github.com/lewechivic"
       },
       {
         "ariaLabel": "linkedin profile",
         "screenReaderLabel": "Linkedin Profile",
         "icon": "ri:linkedin-box-fill",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
+        "url": "https://www.linkedin.com/in/victor-anyalewechi-127066186/"
       },
       {
         "ariaLabel": "dribble profile",
@@ -59,9 +59,10 @@
   },
   "about": {
     "title": "About me",
-    "intro": "Hi, I'm Gianmarco, a front-end software developer from Italy.",
-    "toolsIntro": "My primary tools of choice includes:",
+    "intro": "Hi, Meet Victor, I create magical-looking UIs and solve UX problems; a UI/UX Designer from Nigeria, based in Edmonton, Canada.",
+    "toolsIntro": "My primary tools for making magic includes:",
     "tools": [
+      "Figma",
       "JavaScript",
       "React",
       "Solidjs",
@@ -69,27 +70,27 @@
       "Svelte",
       "Nodejs"
     ],
-    "passion": "Beyond coding, I'm passionate about design, illustration, animation and 3D modelling and traveling. An unusual hobby of mine is collecting vintage passports, they're interesting pieces of history to me.",
-    "approach": "While I have some preferred tools, I always choose the best one for the job, even if it's not on my usual list. My goal is to find the right solution for each project."
+    "passion": "Outside design, I love creating and editing videos for content. I play the keyboard and make music always, but I play video games when I can. Also, the gym is my second favorite place, with my first being the presence of my Maker.",
+    "approach": "I start my design process with user research, which includes knowing the user goals and pain points, then moodboarding and sketching. After that, I go into making low-fi prototypes, wireframing, then hi-fi prototypes."
   },
   "contacts": {
     "title": "Let's start working together!",
     "contactDetailsTitle": "Contact Details",
-    "email": "contact@gianmarcocavallo.com",
-    "location": "Italy",
+    "email": "vcanyalewechi@gmail.com",
+    "location": "Canada",
     "socialsTitle": "Socials",
     "socialLinks": [
       {
         "label": "Linkedin",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
+        "url": "https://www.linkedin.com/in/victor-anyalewechi-127066186/"
       },
       {
         "label": "Github",
-        "url": "https://github.com/Ladvace"
+        "url": "https://github.com/lewechivic"
       },
       {
-        "label": "Discord",
-        "url": "https://discordapp.com/users/163300027618295808"
+        "label": "Instagram",
+        "url": "https://www.instagram.com/vicanyalewechi/"
       }
     ]
   },
