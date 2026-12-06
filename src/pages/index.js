@@ -6,13 +6,12 @@ import ContactsCard from "../components/ContactsCard";
 import TimeZone from "../components/TimeZoneCard";
 import AboutMe from "../components/AboutMe";
 import Now from "../components/Now";
-import ContentPlaceholder from "../components/WeatherCard";
 import profileData from "@/data/profile.json";
 import { getWeatherForProfile } from "@/lib/weather";
 import WeatherCard from "../components/WeatherCard";
 // import Globe from "../components/Globe";
 
-export async function getSeverSideProps() {
+export async function getServerSideProps() {
   const weather = await getWeatherForProfile(
     profileData,
     process.env.OPENWEATHER_API_KEY

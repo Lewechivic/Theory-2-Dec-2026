@@ -41,20 +41,20 @@
         "url": "https://www.linkedin.com/in/victor-anyalewechi-127066186/"
       },
       {
-        "ariaLabel": "dribble profile",
-        "screenReaderLabel": "Dribble Profile",
-        "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Ladvace_Jace"
+        "ariaLabel": "behance profile",
+        "screenReaderLabel": "Behance Profile",
+        "icon": "ri:behance-fill",
+        "url": "https://behance.net/victoranyalewechi"
       }
     ],
     "supportLink": {
-      "url": "https://ko-fi.com/M4M71O34X",
+      "url": "https://ko-fi.com/anyalewechivictor",
       "imageSrc": "https://storage.ko-fi.com/cdn/kofi6.png?v=6",
       "imageAlt": "Buy Me a Coffee at ko-fi.com"
     },
     "image": {
       "src": "/me.webp",
-      "alt": "memoji of gianmarco"
+      "alt": "memoji of victor"
     }
   },
   "about": {
@@ -102,7 +102,7 @@
     "title": "Now",
     "helpLabel": "what's that ?",
     "helpUrl": "https://sive.rs/nowff",
-    "status": "Currently working fulltime"
+    "status": "Open to Full-time Roles"
   },
   "sections": {
     "schoolAssignment": {
