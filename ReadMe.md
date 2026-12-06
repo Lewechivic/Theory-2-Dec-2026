@@ -4,7 +4,6 @@
 > GitHub Username: Lewechivic
 
 <img width="1916" height="991" alt="screenshot" src="https://github.com/user-attachments/assets/6cff0c6a-9cb5-4051-90bd-713e9b0b3672" />
-![Website Screenshot](./docs/images/screenshot.png)
 
 In this assignment, you will demonstrate your ability to
 
